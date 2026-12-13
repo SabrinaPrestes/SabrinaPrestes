@@ -4,7 +4,7 @@
 
 Desenvolvo com Inteligência Artificial, com foco em qualidade.
 
-Uso agentes de IA integrados em ferramentas para criar e corrigir automações de testes, investigar problemas e produzir documentação técnica, verificação de dados com SQL seguindo as regras de segurança da empresa.
+Uso agentes de IA integrados em ferramentas para criar e corrigir automações de testes, investigar problemas, produzir documentação técnica e verificar dados com SQL, seguindo as regras de segurança da empresa.
 
 Minha base em QA faz diferença: a qualidade guia o meu trabalho, e reviso cada entrega com cuidado para manter o código limpo, simples e confiável.
 
