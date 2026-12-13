@@ -16,14 +16,16 @@ Também atuo com deploys, monitoramento de aplicações e correção de jornadas
 
 ### 🔧 Tecnologias
 
-![Devin](https://img.shields.io/badge/Devin-1F2937?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Octane](https://img.shields.io/badge/Octane-0073E7?style=for-the-badge)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<p align="left">
+<img alt="Devin" title="Devin" width="30px" src="https://devin.ai/favicon.svg" />&nbsp;
+<img alt="Claude" title="Claude" width="30px" src="https://cdn.simpleicons.org/claude" />&nbsp;
+<img alt="MCP" title="MCP (Model Context Protocol)" width="30px" src="https://cdn.simpleicons.org/modelcontextprotocol/000000/ffffff" />&nbsp;
+<img alt="Java" title="Java" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />&nbsp;
+<img alt="Spring Boot" title="Spring Boot" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />&nbsp;
+<img alt="GitHub Actions" title="GitHub Actions" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" />&nbsp;
+<img alt="Grafana" title="Grafana" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" />&nbsp;
+<img alt="Jira" title="Jira" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" />&nbsp;
+<img alt="Octane" title="Octane (OpenText)" width="30px" src="https://cdn.simpleicons.org/opentext" />&nbsp;
+<img alt="Confluence" title="Confluence" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/confluence/confluence-original.svg" />&nbsp;
+<img alt="SQL" title="SQL" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+</p>
