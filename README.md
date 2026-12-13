@@ -1,86 +1,39 @@
 # 👩🏻‍💻 Sabrina Prestes
 
-**`Desenvolvedora Backend em Progresso`**
+**`IT Developer | Desenvolvimento com IA | Automação de Testes e Qualidade de Software`**
 
-Desenvolvo automações para aplicações mobile com Java e Swift. Estou em transição de carreira para me tornar uma desenvolvedora backend.
+Desenvolvo com Inteligência Artificial, sempre com foco em qualidade.
 
-<p align="left">
-        <a href="https://www.linkedin.com/in/sabrina-prestes-de-oliveira25/" target="_blank">
-        <img 
-            alt="LinkedIn Profile" 
-            title="Visite meu LinkedIn" 
-            src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge&labelColor=0A66C2" 
-        />
-    </a>  
-</p>
+Sou IT Developer na F1RST Digital Services. Uso agentes de IA integrados às ferramentas do time para criar e corrigir automações de testes, investigar problemas e produzir documentação técnica, seguindo as regras de segurança da empresa.
+
+Minha base em QA faz diferença: a qualidade guia o meu trabalho, e reviso cada entrega com cuidado para manter o código limpo, simples e confiável.
+
+Também atuo com deploys, monitoramento de aplicações e correção de jornadas de clientes, ajudando a manter os sistemas estáveis.
+
+🎓 Formada em Segurança da Informação pela Fatec Araraquara.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sabrina-prestes-de-oliveira25/)
 
 ---
 
+### 🤖 Inteligência Artificial
 
-### 🤖 Linguagens e Tecnologias
+![Devin](https://img.shields.io/badge/Devin-1F2937?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
+![IA Generativa](https://img.shields.io/badge/IA_Generativa-6E40C9?style=for-the-badge)
 
-<img 
-    align="left" 
-    alt="Java" 
-    title="Java" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" 
-/>
+### 💻 Desenvolvimento e Testes
 
-<img 
-    align="left" 
-    alt="MongoDB" 
-    title="MongoDB" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="MySQL" 
-    title="MySQL" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Spring Boot" 
-    title="Spring Boot" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Postman" 
-    title="Postman" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Jenkins" 
-    title="Jenkins" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Swift" 
-    title="Swift" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" 
-/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+### 🚀 CI/CD e Ferramentas
 
-<br/><br/>
-
-
-
-
-
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+![Octane](https://img.shields.io/badge/Octane-0073E7?style=for-the-badge)
